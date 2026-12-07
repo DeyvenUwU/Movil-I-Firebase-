@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "689310215983",
+    "project_id": "movil-i---practica-firebase",
+    "storage_bucket": "movil-i---practica-firebase.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:689310215983:android:c5c46198a6bd7ed2c0fbda",
+        "android_client_info": {
+          "package_name": "com.example.makeitso"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAwrd1GJa8JO_qL4mZkj83K7nVG-NuQvOc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
